@@ -5,7 +5,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class MemberService {
-	
+
 	@Autowired
 	MemberDao memberDao;
 
@@ -17,10 +17,16 @@ public class MemberService {
 		 * System.out.println(memberDto.getM_mail());
 		 * System.out.println(memberDto.getM_phone());
 		 */
+		 
 		memberDao.insertNewMember(memberDto);
+
+	}
+
+	public void signInConfirm(MemberDto memberDto) {
+		
+		memberDao.searchMemberByMemIdMemPw(memberDto);
+		
 		
 	}
 
-	
-	
 }

@@ -7,7 +7,7 @@ public class MemberDto {
 	private String m_mail;
 	private String m_phone;
 	
-
+//setter가 있어야 controller에서 데이터를 가져올 수 있다
 	
 	public String getM_id() {
 		return m_id;
